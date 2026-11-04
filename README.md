@@ -16,6 +16,7 @@
   <img alt="Python" src="https://img.shields.io/badge/python-3.10%2B-3776AB">
   <img alt="Frequency" src="https://img.shields.io/badge/frequency-Jiten%20%2B%20Yomitan-F59E0B">
   <img alt="Anki" src="https://img.shields.io/badge/Anki-add--on-2563EB">
+  <a href="https://discord.skerritt.blog"><img alt="Discord" src="https://img.shields.io/discord/754001738184392704?logo=discord&label=Discord"></a>
 </p>
 
 <p align="center">
